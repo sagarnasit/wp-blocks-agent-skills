@@ -1,0 +1,47 @@
+{
+  "apiVersion": 3,
+  "name": "core/list",
+  "title": "List",
+  "category": "text",
+  "description": "Create ordered or unordered lists.",
+  "attributes": {
+    "values": {
+      "type": "string",
+      "source": "html",
+      "selector": "ul,ol",
+      "multiline": "li",
+      "default": ""
+    },
+    "ordered": {
+      "type": "boolean",
+      "default": false
+    },
+    "reversed": {
+      "type": "boolean",
+      "default": false
+    },
+    "start": {
+      "type": "number"
+    },
+    "type": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "color": {
+      "text": true,
+      "background": true,
+      "link": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    }
+  }
+}

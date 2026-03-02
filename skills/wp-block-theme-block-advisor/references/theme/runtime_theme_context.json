@@ -1,0 +1,17 @@
+{
+  "source_mode": "none",
+  "origins_included": [
+    "default",
+    "blocks",
+    "theme"
+  ],
+  "active_stylesheet": null,
+  "parent_template": null,
+  "permissions_ok": false,
+  "confidence": 0.1,
+  "warnings": [
+    "Unable to resolve WP-CLI, REST, or static theme context. Generated empty contexts."
+  ],
+  "settings": {},
+  "styles": {}
+}

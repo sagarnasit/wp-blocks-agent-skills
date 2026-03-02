@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Navigation Block"
+  short_description: "Implement WordPress core/navigation block correctly"
+  default_prompt: "Use $wp-core-navigation-block to implement this section with core/navigation settings and theme/runtime token mapping first."

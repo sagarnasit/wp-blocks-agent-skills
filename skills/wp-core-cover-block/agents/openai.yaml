@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Cover Block"
+  short_description: "Implement WordPress core/cover block correctly"
+  default_prompt: "Use $wp-core-cover-block to implement this section with core/cover settings and theme/runtime token mapping first."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Paragraph Block"
+  short_description: "Implement WordPress core/paragraph block correctly"
+  default_prompt: "Use $wp-core-paragraph-block to implement this section with core/paragraph settings and theme/runtime token mapping first."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP List Block"
+  short_description: "Implement WordPress core/list block correctly"
+  default_prompt: "Use $wp-core-list-block to implement this section with core/list settings and theme/runtime token mapping first."

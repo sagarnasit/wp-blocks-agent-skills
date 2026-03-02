@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "block_name": "core/buttons",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/buttons/block.json"
+    },
+    {
+      "block_name": "core/columns",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/columns/block.json"
+    },
+    {
+      "block_name": "core/cover",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/cover/block.json"
+    },
+    {
+      "block_name": "core/group",
+      "kind": "core",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/group/block.json",
+      "status": "active",
+      "owner": "core",
+      "notes": ""
+    },
+    {
+      "block_name": "core/heading",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/heading/block.json"
+    },
+    {
+      "block_name": "core/image",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/image/block.json"
+    },
+    {
+      "block_name": "core/list",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/list/block.json"
+    },
+    {
+      "block_name": "core/navigation",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/navigation/block.json"
+    },
+    {
+      "block_name": "core/paragraph",
+      "kind": "core",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/paragraph/block.json",
+      "status": "active",
+      "owner": "core",
+      "notes": "Seed profile for typography and color gating examples."
+    },
+    {
+      "block_name": "core/query",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/query/block.json"
+    },
+    {
+      "block_name": "core/quote",
+      "kind": "core",
+      "status": "active",
+      "owner": "core",
+      "notes": "",
+      "source_type": "wp-core",
+      "source_ref": "wp-6.5.5",
+      "block_json_path": "references/blocks/sources/core/wp-6.5.5/quote/block.json"
+    }
+  ]
+}

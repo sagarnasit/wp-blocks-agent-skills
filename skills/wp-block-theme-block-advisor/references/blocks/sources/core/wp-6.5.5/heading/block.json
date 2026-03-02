@@ -1,0 +1,45 @@
+{
+  "apiVersion": 3,
+  "name": "core/heading",
+  "title": "Heading",
+  "category": "text",
+  "description": "Introduce new sections and organize content.",
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": "h1",
+      "default": ""
+    },
+    "level": {
+      "type": "number",
+      "default": 2
+    },
+    "textAlign": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true,
+      "link": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true,
+      "letterSpacing": true,
+      "textTransform": true
+    }
+  }
+}

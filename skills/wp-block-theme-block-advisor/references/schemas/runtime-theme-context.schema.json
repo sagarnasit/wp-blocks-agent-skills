@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/wp-block-theme-block-advisor/runtime-theme-context.schema.json",
+  "title": "Runtime Theme Context",
+  "type": "object",
+  "required": [
+    "source_mode",
+    "origins_included",
+    "active_stylesheet",
+    "parent_template",
+    "permissions_ok",
+    "confidence",
+    "warnings",
+    "settings",
+    "styles"
+  ],
+  "properties": {
+    "source_mode": {
+      "type": "string"
+    },
+    "origins_included": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "active_stylesheet": {
+      "type": ["string", "null"]
+    },
+    "parent_template": {
+      "type": ["string", "null"]
+    },
+    "permissions_ok": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "settings": {
+      "type": "object"
+    },
+    "styles": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

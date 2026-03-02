@@ -1,0 +1,36 @@
+{
+  "apiVersion": 3,
+  "name": "core/columns",
+  "title": "Columns",
+  "category": "design",
+  "description": "Display content in multiple columns.",
+  "attributes": {
+    "verticalAlignment": {
+      "type": "string"
+    },
+    "isStackedOnMobile": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "gradients": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "layout": {
+      "allowSwitching": true,
+      "allowSizingOnChildren": true
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Heading Block"
+  short_description: "Implement WordPress core/heading block correctly"
+  default_prompt: "Use $wp-core-heading-block to implement this section with core/heading settings and theme/runtime token mapping first."

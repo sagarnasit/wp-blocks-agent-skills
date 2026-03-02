@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Block Advisor"
+  short_description: "Block-specific WordPress theme implementation help"
+  default_prompt: "Use $wp-block-theme-block-advisor to map this design to a specific WordPress block and theme/global-style constraints."

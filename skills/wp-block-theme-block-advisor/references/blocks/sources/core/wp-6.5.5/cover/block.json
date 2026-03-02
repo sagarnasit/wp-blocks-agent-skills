@@ -1,0 +1,66 @@
+{
+  "apiVersion": 3,
+  "name": "core/cover",
+  "title": "Cover",
+  "category": "media",
+  "description": "Add an image or video with an overlaid text section.",
+  "attributes": {
+    "url": {
+      "type": "string"
+    },
+    "id": {
+      "type": "number"
+    },
+    "dimRatio": {
+      "type": "number",
+      "default": 50
+    },
+    "overlayColor": {
+      "type": "string"
+    },
+    "customOverlayColor": {
+      "type": "string"
+    },
+    "isDark": {
+      "type": "boolean",
+      "default": true
+    },
+    "minHeight": {
+      "type": "number"
+    },
+    "minHeightUnit": {
+      "type": "string"
+    },
+    "contentPosition": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": [
+      "left",
+      "center",
+      "right",
+      "wide",
+      "full"
+    ],
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "layout": {
+      "allowSwitching": true
+    }
+  }
+}

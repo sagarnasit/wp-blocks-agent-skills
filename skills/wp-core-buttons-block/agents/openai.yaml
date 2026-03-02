@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Buttons Block"
+  short_description: "Implement WordPress core/buttons block correctly"
+  default_prompt: "Use $wp-core-buttons-block to implement this section with core/buttons settings and theme/runtime token mapping first."

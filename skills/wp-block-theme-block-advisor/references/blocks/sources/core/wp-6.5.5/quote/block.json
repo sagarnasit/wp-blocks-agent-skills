@@ -1,0 +1,41 @@
+{
+  "apiVersion": 3,
+  "name": "core/quote",
+  "title": "Quote",
+  "category": "text",
+  "description": "Give quoted text visual emphasis.",
+  "attributes": {
+    "value": {
+      "type": "string",
+      "source": "html",
+      "selector": "blockquote p",
+      "default": ""
+    },
+    "citation": {
+      "type": "string",
+      "source": "html",
+      "selector": "cite",
+      "default": ""
+    },
+    "textAlign": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    }
+  }
+}

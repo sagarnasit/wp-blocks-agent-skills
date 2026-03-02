@@ -1,0 +1,60 @@
+{
+  "apiVersion": 3,
+  "name": "core/image",
+  "title": "Image",
+  "category": "media",
+  "description": "Insert an image to make a visual statement.",
+  "attributes": {
+    "id": {
+      "type": "number"
+    },
+    "url": {
+      "type": "string",
+      "source": "attribute",
+      "selector": "img",
+      "attribute": "src"
+    },
+    "alt": {
+      "type": "string",
+      "source": "attribute",
+      "selector": "img",
+      "attribute": "alt",
+      "default": ""
+    },
+    "caption": {
+      "type": "rich-text",
+      "source": "rich-text",
+      "selector": "figcaption"
+    },
+    "sizeSlug": {
+      "type": "string"
+    },
+    "linkDestination": {
+      "type": "string"
+    },
+    "align": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": [
+      "left",
+      "center",
+      "right",
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "color": {
+      "background": true,
+      "gradients": true
+    },
+    "typography": {
+      "fontSize": true
+    }
+  }
+}

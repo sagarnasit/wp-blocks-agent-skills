@@ -1,0 +1,42 @@
+{
+  "apiVersion": 3,
+  "name": "core/buttons",
+  "title": "Buttons",
+  "category": "design",
+  "description": "Prompt visitors to take action with a button layout.",
+  "attributes": {
+    "contentJustification": {
+      "type": "string"
+    },
+    "orientation": {
+      "type": "string",
+      "default": "horizontal"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "layout": {
+      "allowSwitching": true,
+      "allowOrientation": true
+    }
+  }
+}

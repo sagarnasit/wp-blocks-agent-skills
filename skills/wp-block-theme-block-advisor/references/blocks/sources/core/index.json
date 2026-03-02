@@ -1,0 +1,17 @@
+{
+  "latest_version": "wp-6.5.5",
+  "block_count": 11,
+  "blocks": {
+    "core/buttons": "references/blocks/sources/core/wp-6.5.5/buttons/block.json",
+    "core/columns": "references/blocks/sources/core/wp-6.5.5/columns/block.json",
+    "core/cover": "references/blocks/sources/core/wp-6.5.5/cover/block.json",
+    "core/group": "references/blocks/sources/core/wp-6.5.5/group/block.json",
+    "core/heading": "references/blocks/sources/core/wp-6.5.5/heading/block.json",
+    "core/image": "references/blocks/sources/core/wp-6.5.5/image/block.json",
+    "core/list": "references/blocks/sources/core/wp-6.5.5/list/block.json",
+    "core/navigation": "references/blocks/sources/core/wp-6.5.5/navigation/block.json",
+    "core/paragraph": "references/blocks/sources/core/wp-6.5.5/paragraph/block.json",
+    "core/query": "references/blocks/sources/core/wp-6.5.5/query/block.json",
+    "core/quote": "references/blocks/sources/core/wp-6.5.5/quote/block.json"
+  }
+}

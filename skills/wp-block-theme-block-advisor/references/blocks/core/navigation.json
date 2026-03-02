@@ -1,0 +1,320 @@
+{
+  "block_name": "core/navigation",
+  "title": "Navigation",
+  "description": "Display a navigation menu.",
+  "attributes": {
+    "overlayMenu": {
+      "type": "string"
+    },
+    "layout": {
+      "type": "object"
+    },
+    "textColor": {
+      "type": "string"
+    },
+    "customTextColor": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true,
+      "link": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "layout": {
+      "allowSwitching": true
+    }
+  },
+  "editor_controls_matrix": [
+    {
+      "control": "spacing.padding",
+      "requires_block_support": "spacing.padding",
+      "requires_theme_setting": "settings.spacing.padding",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "spacing.margin",
+      "requires_block_support": "spacing.margin",
+      "requires_theme_setting": "settings.spacing.margin",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "spacing.blockGap",
+      "requires_block_support": "spacing.blockGap",
+      "requires_theme_setting": "settings.spacing.blockGap",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "color.text",
+      "requires_block_support": "color.text",
+      "requires_theme_setting": "settings.color.text",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "color.background",
+      "requires_block_support": "color.background",
+      "requires_theme_setting": "settings.color.background",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "color.link",
+      "requires_block_support": "color.link",
+      "requires_theme_setting": "settings.color.link",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "typography.fontSize",
+      "requires_block_support": "typography.fontSize",
+      "requires_theme_setting": "settings.typography.fontSizes",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "typography.lineHeight",
+      "requires_block_support": "typography.lineHeight",
+      "requires_theme_setting": "settings.typography.lineHeight",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "typography.fontFamily",
+      "requires_block_support": "typography.fontFamily",
+      "requires_theme_setting": "settings.typography.fontFamilies",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "layout.contentSize",
+      "requires_block_support": "layout",
+      "requires_theme_setting": "settings.layout.contentSize",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    },
+    {
+      "control": "layout.wideSize",
+      "requires_block_support": "layout",
+      "requires_theme_setting": "settings.layout.wideSize",
+      "block_support_enabled": true,
+      "theme_setting_enabled": false,
+      "available": false
+    }
+  ],
+  "theme_gating_matrix": [
+    {
+      "control": "spacing.padding",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "spacing.margin",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "spacing.blockGap",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "color.text",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "color.background",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "color.link",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "typography.fontSize",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "typography.lineHeight",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "typography.fontFamily",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "layout.contentSize",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    },
+    {
+      "control": "layout.wideSize",
+      "blocked_by": [
+        "theme_setting"
+      ],
+      "available": false
+    }
+  ],
+  "layout_interactions": [
+    {
+      "interaction": "layout.width_constraints",
+      "description": "Block can participate in content/wide width layout constraints."
+    },
+    {
+      "interaction": "spacing.blockGap",
+      "description": "Block gap follows theme spacing settings and layout context."
+    }
+  ],
+  "token_mapping": [
+    {
+      "design_token": "color.palette",
+      "theme_json_path": "settings.color.palette",
+      "block_support_path": "color",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "color.gradients",
+      "theme_json_path": "settings.color.gradients",
+      "block_support_path": "color.gradients",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "spacing.scale",
+      "theme_json_path": "settings.spacing.spacingScale",
+      "block_support_path": "spacing",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "typography.fontSizes",
+      "theme_json_path": "settings.typography.fontSizes",
+      "block_support_path": "typography.fontSize",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "typography.fontFamilies",
+      "theme_json_path": "settings.typography.fontFamilies",
+      "block_support_path": "typography.fontFamily",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "layout.contentSize",
+      "theme_json_path": "settings.layout.contentSize",
+      "block_support_path": "layout",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    },
+    {
+      "design_token": "layout.wideSize",
+      "theme_json_path": "settings.layout.wideSize",
+      "block_support_path": "layout",
+      "theme_value_present": false,
+      "block_support_enabled": true,
+      "notes": "Use when block support and theme token are both available."
+    }
+  ],
+  "runtime_override_notes": [
+    "Resolve base context first (default+blocks+theme) before block-level recommendations.",
+    "Runtime context may include user-origin Global Styles overrides.",
+    "Context confidence reduced because WP-CLI merged origins were not used."
+  ],
+  "fallback_policy": {
+    "allow_custom_class": {
+      "allowed": false,
+      "conditions": [
+        "Only when required selector hooks are unavailable via block supports and theme settings.",
+        "Document why block wrapper and style engine output cannot satisfy requirement."
+      ]
+    },
+    "allow_custom_css": {
+      "allowed": false,
+      "conditions": [
+        "Only when design cannot be expressed through block attributes/supports and theme.json tokens.",
+        "Include explicit mapping attempt showing unavailable controls."
+      ]
+    },
+    "allow_custom_js": {
+      "allowed": false,
+      "conditions": [
+        "Only for behavior not available through block supports or native APIs.",
+        "Include accessibility and performance rationale."
+      ]
+    }
+  },
+  "examples": [
+    {
+      "scenario": "Apply design tokens to core/navigation without custom CSS",
+      "steps": [
+        "Confirm control availability in editor_controls_matrix.",
+        "Choose matching theme token from token_mapping.",
+        "Set block attributes first and evaluate fallback policy only if required."
+      ]
+    }
+  ]
+}

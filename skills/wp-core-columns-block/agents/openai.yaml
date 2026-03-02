@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Columns Block"
+  short_description: "Implement WordPress core/columns block correctly"
+  default_prompt: "Use $wp-core-columns-block to implement this section with core/columns settings and theme/runtime token mapping first."

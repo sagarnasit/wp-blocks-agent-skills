@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Image Block"
+  short_description: "Implement WordPress core/image block correctly"
+  default_prompt: "Use $wp-core-image-block to implement this section with core/image settings and theme/runtime token mapping first."

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/wp-block-theme-block-advisor/block-profile.schema.json",
+  "title": "Block Profile",
+  "type": "object",
+  "required": [
+    "block_name",
+    "attributes",
+    "supports",
+    "editor_controls_matrix",
+    "theme_gating_matrix",
+    "layout_interactions",
+    "token_mapping",
+    "runtime_override_notes",
+    "fallback_policy",
+    "examples"
+  ],
+  "properties": {
+    "block_name": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*/[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "attributes": {
+      "type": "object"
+    },
+    "supports": {
+      "type": "object"
+    },
+    "editor_controls_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "control",
+          "requires_block_support",
+          "requires_theme_setting"
+        ],
+        "properties": {
+          "control": {
+            "type": "string"
+          },
+          "requires_block_support": {
+            "type": "string"
+          },
+          "requires_theme_setting": {
+            "type": "string"
+          },
+          "block_support_enabled": {
+            "type": "boolean"
+          },
+          "theme_setting_enabled": {
+            "type": "boolean"
+          },
+          "available": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "theme_gating_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "layout_interactions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "token_mapping": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "runtime_override_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fallback_policy": {
+      "type": "object"
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "additionalProperties": true
+}

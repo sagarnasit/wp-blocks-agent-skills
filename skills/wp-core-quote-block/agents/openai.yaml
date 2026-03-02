@@ -1,0 +1,4 @@
+interface:
+  display_name: "WP Quote Block"
+  short_description: "Implement WordPress core/quote block correctly"
+  default_prompt: "Use $wp-core-quote-block to implement this section with core/quote settings and theme/runtime token mapping first."
