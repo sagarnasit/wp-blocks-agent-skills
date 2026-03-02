@@ -1,0 +1,28 @@
+{
+  "name": "wp-blocks-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WordPress block-theme AI skill generation toolkit",
+  "bin": {
+    "wp-block-skills-build": "shared/scripts/skillpack-build.mjs",
+    "wp-block-skills-install": "shared/scripts/skillpack-install.mjs"
+  },
+  "scripts": {
+    "rebuild": "node skills/wp-block-theme-block-advisor/scripts/rebuild_all.js",
+    "rebuild:fast": "node skills/wp-block-theme-block-advisor/scripts/rebuild_all.js --skip-sync",
+    "sync:core": "node skills/wp-block-theme-block-advisor/scripts/sync_core_blocks.js",
+    "create:block-skill": "node skills/wp-block-theme-block-advisor/scripts/create_block_skill.js",
+    "build:profiles": "node skills/wp-block-theme-block-advisor/scripts/build_block_profiles.js",
+    "resolve:context": "node skills/wp-block-theme-block-advisor/scripts/resolve_context.js",
+    "validate": "node skills/wp-block-theme-block-advisor/scripts/validate_profiles.js",
+    "skillpack:build": "node shared/scripts/skillpack-build.mjs",
+    "skillpack:install": "node shared/scripts/skillpack-install.mjs",
+    "skillpack:list": "node shared/scripts/skillpack-install.mjs --list",
+    "install:skills": "node shared/scripts/skillpack-install.mjs",
+    "eval:harness": "node eval/harness/run.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

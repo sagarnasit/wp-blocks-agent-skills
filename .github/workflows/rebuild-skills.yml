@@ -1,0 +1,57 @@
+name: Rebuild WP Block Skills
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * 1'
+  push:
+    paths:
+      - 'skills/wp-block-theme-block-advisor/scripts/**'
+      - 'skills/wp-block-theme-block-advisor/references/blocks/registry.yaml'
+      - 'skills/wp-block-theme-block-advisor/references/schemas/**'
+      - '.github/workflows/rebuild-skills.yml'
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync core block snapshots
+        run: |
+          node skills/wp-block-theme-block-advisor/scripts/sync_core_blocks.js --wp-version wp-latest-stable
+
+      - name: Run tests
+        run: |
+          npm test
+
+      - name: Rebuild artifacts
+        run: |
+          node skills/wp-block-theme-block-advisor/scripts/rebuild_all.js --skip-sync
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: rebuild wp block skill artifacts"
+          branch: "codex/rebuild-wp-block-skills"
+          title: "chore: rebuild wp block skill artifacts"
+          body: |
+            Automated rebuild of WordPress block skill artifacts.
+
+            Includes:
+            - core block metadata snapshot refresh
+            - regenerated block profiles
+            - context artifact refresh
+          labels: |
+            automation
+            wp-block-skills
